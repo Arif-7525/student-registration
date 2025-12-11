@@ -1,0 +1,54 @@
+body {
+    background-color: #ff6a00;   /* Deep Orange */
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    width: 700px;
+    background: #ff884d;   /* Slightly lighter deep orange */
+    padding: 30px;
+    margin: 25px auto;
+    border-radius: 12px;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 5px;
+}
+
+p {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+/* SIDE-BY-SIDE FORM ROW */
+.row {
+    display: flex;
+    align-items: center;
+    margin-bottom: 18px;
+}
+
+.row label {
+    width: 160px;
+    font-weight: bold;
+}
+
+.row input,
+.row select {
+    width: 40%;      /* Smaller input width */
+    padding: 6px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.gender-box {
+    line-height: 22px;
+}
+
+.btn {
+    padding: 8px 20px;
+    margin-top: 10px;
+    border: 1px solid #555;
+    border-radius: 4px;
+    cursor: pointer;
+}
